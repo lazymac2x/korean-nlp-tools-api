@@ -1,0 +1,6 @@
+name: korean-nlp-tools-api
+description: "한국어 형태소 분석, 맞춤법 검사, 조사 자동 교정, 문장 정규화를 REST/MCP로 제공하는 한국어 특화 NLP API"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
